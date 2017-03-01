@@ -1,6 +1,6 @@
 The goal of this application is to make installing LineageOS as easy as possible. If you want a run through of what should happen, seek no further:
 
-First, the Installer will open, the user (you) will need to confirm that they'll read everything and not assume, to avoid messing up. The user will then proceed to download TWRP, GApps, and LineageOS. 
+First, the Installer will open, the user (you) will need to confirm that they'll read everything and not assume anything to avoid messing up. The user will then proceed to download TWRP, GApps, and LineageOS. 
 
 Following that, the program will check to ensure the device is connected properly. 
 
@@ -12,4 +12,4 @@ The device will flash TWRP recovery and reboot into it. After the device is is r
 
 The device should reboot.
 
-Enjoy the new rom :)
+Enjoy the new ROM :)
