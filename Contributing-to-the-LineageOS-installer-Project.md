@@ -25,5 +25,5 @@ The application itself is more of a guide; it does not modify the target in any 
 
 `installer_lineage` runs TWRP commands to install LineageOS. The only interaction the user makes with TWRP is swiping to allow modification to the system.
 
-The rest of the scripts are not used in current versions of development, but they exist in case anyone would like to use them, to either adapt them for this application or use them in their own program.
+The rest of the scripts are not used in current versions of development, but they exist in case anyone would like to use them, to either adapt them for this application or use them in their own program. If you would like more information, check out [What is the source, and how do I use it?] (https://github.com/PJBeans/Lineage-OS-Installer/wiki/What-is-the-source,-and-how-do-I-use-it%3F)
 
