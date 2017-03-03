@@ -6,3 +6,5 @@ The project, including this wiki is still young. If you are unable to develop fo
 
 - An FAQ
 - Anything else YOU feel is required to make everything more user-friendly.
+
+You can add things like: guides, support, really anything.
