@@ -4,7 +4,7 @@ I decided I would create another page for this, just so I have more room to expl
 
 - Anyone can edit the source. No change is too small to count. If you make any sort of edit, you can add your self to message box that appears after clicking "About" in `Form1.vb` (Or add your name where necessary if you use the `cs` branch.
 
--Understand the source may not be stable.
+- Understand the source may not be stable.
 
 To build the source, you need to download Visual Studio. The application uses VS 2017 (RC) Community, but most recent versions should work just fine. You will also need to install git on your desktop.
 
