@@ -1,4 +1,4 @@
-I decided I would create another page for this, just so I have more room to explain. The source of this application is the development version -- once a change is made, it is committed, or "published," to the source. Because of this, the source may be unstable, and as much as anyone contributing should test to ensure there change at least doesn't break the application, you never know what could happen.
+**Note:** The source may be unstable, and as much as anyone contributing should test to ensure there change at least doesn't break the application, you never know what could happen.
 
 - If you want to edit the source, test to ensure your edit doesn't break the application. If you are working on something, it doesn't need to be completed, but the application should still be usable. If you are adding a new button to replace an old one, for example, keep the old button until you test the new one.
 
