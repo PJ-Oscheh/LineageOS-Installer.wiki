@@ -1,13 +1,17 @@
 
 
 # How to build the source
-To build the source, you need to download [Visual Studio](https://www.visualstudio.com/vs/community/). The application was developed with VS 2017 Community, but more recent versions should work just fine. You will also need to install git on your desktop.
+To build the source, you need to download: 
 
-On your desktop, either go to the folder you wish to put (clone) the source in or create a new folder. Open the folder, hold `Shift` and right click in an unoccupied area of the folder. Choose "Open command window here." Following this, type:
+[Visual Studio](https://www.visualstudio.com/vs/community/). 
+[GitHub](https://desktop.github.com/)
+The application was developed with VS 2017 Community, but more recent versions should work just fine.
+
+On your desktop, either go to the folder you wish to put (clone) the source into or create a new folder. Open the folder, hold `Shift` and right click in an unoccupied area of the folder. Choose "Open command window here." Following this, type:
 
 `git clone https://github.com/PJBeans/Lineage-OS-Installer.git`
 
-Note: If you are on Windows 10, and "Open command window here" is not an option, use "Open PowerShell window here"
+Note: If you are on Windows 10, "Open command window here" may not be an option. If this is the case, use "Open PowerShell window here"
 
 After this, congratulations! You have now obtained the source. You may need to open the project in Visual Studio before you can edit it, but it may appear automatically.
 
