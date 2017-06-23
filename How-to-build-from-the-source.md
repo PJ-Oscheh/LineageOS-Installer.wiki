@@ -3,7 +3,7 @@
 # How to build the source
 To build the source, you need to download: 
 
-- [Visual Studio](https://www.visualstudio.com/vs/community/). 
+- [Visual Studio](https://www.visualstudio.com/vs/community/)
 - [GitHub](https://desktop.github.com/)
 
 The application was developed with VS 2017 Community, but more recent versions should work just fine.
