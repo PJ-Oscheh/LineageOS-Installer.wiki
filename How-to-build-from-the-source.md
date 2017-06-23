@@ -3,8 +3,8 @@
 # How to build the source
 To build the source, you need to download: 
 
-[Visual Studio](https://www.visualstudio.com/vs/community/). 
-[GitHub](https://desktop.github.com/)
+- [Visual Studio](https://www.visualstudio.com/vs/community/). 
+- [GitHub](https://desktop.github.com/)
 The application was developed with VS 2017 Community, but more recent versions should work just fine.
 
 On your desktop, either go to the folder you wish to put (clone) the source into or create a new folder. Open the folder, hold `Shift` and right click in an unoccupied area of the folder. Choose "Open command window here." Following this, type:
