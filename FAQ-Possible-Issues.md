@@ -10,18 +10,23 @@ This is normal. The installation should simply continue; there is nothing wrong 
 
 # "Update Error (7)"
 
-This is normally caused by a bad update package. This is not your fault; you just need to wait a day or two (or maybe even a week) for a working package to be released. As time goes on, these will be less common.
+This is a general error when an operation in TWRP fails. Common causes include:
+- You downloaded a ROM for the incorrect device
+- The update package is corrupt
 
 The Fix:
-You will need to temporarily restore stock android to contiue using your phone or tablet. After a patched update has been released, you can attempt to install LineageOS again. In the mean time:
 
-On the device, power it off. (Don't reboot it; shut it down)
-Hold down the volume down button, along with the powere button. Keep holding it until you see the bootloader (you shoud see a "dead android."
+- Ensure you downloaded the correct ROM for your device.
+- If the ROM is correct, you can download an older nightly or restore your stock ROM.
 
-Use the volume buttons to scroll. Select recovery (with the power button) and wait for TWRP to start up.
+### To restore stock:
 
-When TWRP boots, allow modifying the system (swipe) and select `Restore`. 
-
-Select the only folder
+(This functionality will be added to the installer for one-click operation. Until then:)
+Power off your device.
+Hold Volume Down while holding the Power button
+Use the Volume keys to scroll, and select "Recovery Mode"
+Swipe to allow modifications
+Select "Restore"
+Select the folder, and begin the restoration.
 
 Allow the restore to finish, and reboot the system.
