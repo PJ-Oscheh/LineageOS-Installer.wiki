@@ -1,9 +1,5 @@
 The installation should be nice and smooth, however, there is always the unfortunate possibility something may mess up. This guide will teach you how to solve these errors and continue your installation of LineageOS, or, worst-case scenario, temporarily go back to normal Android.
 
-Quick terminology:
-
-Update Package: The LineageOS zip file
-
 # "Error: Unknown command (log)"
 
 This is normal. The installation should simply continue; there is nothing wrong with your update package or system.
