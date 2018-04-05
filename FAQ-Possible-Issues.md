@@ -4,7 +4,7 @@ Quick terminology:
 
 Update Package: The LineageOS zip file
 
-# "Error: Unkown command (log)"
+# "Error: Unknown command (log)"
 
 This is normal. The installation should simply continue; there is nothing wrong with your update package or system.
 
